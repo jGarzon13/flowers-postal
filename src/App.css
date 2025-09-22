@@ -199,3 +199,31 @@ h1 {
   from { box-shadow: 0 0 6px 2px rgba(255, 255, 0, 0.8); }
   to { box-shadow: 0 0 12px 4px rgba(255, 255, 0, 1); }
 }
+
+/* Pantalla inicial */
+.start-screen {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(to top, #0d1b2a, #000);
+  color: white;
+}
+
+.start-button {
+  margin-top: 20px;
+  padding: 12px 24px;
+  font-size: 18px;
+  font-family: 'Poppins', sans-serif;
+  background: #ffd700;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.start-button:hover {
+  transform: scale(1.1);
+  background: #fbc02d;
+}
